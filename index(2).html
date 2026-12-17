@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Jazbiya ♡</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Great+Vibes&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+<style>
+:root{--pink:#f6cbd8;--deep:#a94e70;--ink:#684451;--cream:#fffaf7;--rose:#fbe7ed}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:'DM Sans',sans-serif;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.22;background-image:radial-gradient(#d88ca8 .7px,transparent .7px);background-size:13px 13px;z-index:-1}
+button{font:inherit;cursor:pointer}.hero{min-height:100svh;display:grid;place-items:center;padding:28px 18px;position:relative;overflow:hidden;background:radial-gradient(ellipse at 50% 45%,#fff 0,#fff7f8 42%,#f8dce5 100%)}
+.hero-card{width:min(620px,100%);text-align:center;padding:54px 24px 48px;border:1px solid #edc4d2;background:#fffaf7d9;box-shadow:0 18px 60px #b66c8520;border-radius:7px;position:relative}
+.hero-card:before,.hero-card:after{content:"";position:absolute;width:55px;height:55px;border:1px solid #e6b7c8;border-radius:50%;opacity:.7}
+.hero-card:before{top:12px;left:12px}.hero-card:after{bottom:12px;right:12px}
+.eyebrow{font-size:10px;letter-spacing:3px;text-transform:uppercase;color:#b66b85}
+h1{font:clamp(54px,12vw,88px)/1.05 'Great Vibes',cursive;color:var(--deep);font-weight:400;margin:18px 0 8px}
+.subtitle{font:italic 17px 'Playfair Display',serif;color:#946273;margin:0 auto 28px;max-width:350px}
+.bow{font-size:30px;display:block;margin-bottom:10px}
+.primary{border:0;border-radius:30px;background:#c97896;color:white;padding:13px 25px;box-shadow:0 7px 18px #c9789638;transition:.2s}
+.primary:hover{transform:translateY(-2px);background:#ad5e7c}
+.corner{position:absolute;color:#d28aa3;font-size:26px;opacity:.7}.c1{top:8%;left:8%}.c2{right:8%;top:16%}.c3{bottom:12%;left:10%}.c4{bottom:9%;right:11%}
+main{max-width:900px;margin:auto;padding:60px 20px 80px}
+section{margin:0 auto 66px;text-align:center}
+.kicker{font-size:10px;letter-spacing:3px;text-transform:uppercase;color:#b66b85}
+h2{font:italic 34px 'Playfair Display',serif;color:#9f526f;margin:12px 0 18px}
+.intro{max-width:570px;margin:auto;line-height:1.9;font-size:15px;color:#765461}
+.note{max-width:620px;margin:26px auto 0;padding:30px 28px;background:#fff;border:1px solid #f0d1dc;box-shadow:0 12px 30px #a94e7010;position:relative;text-align:left;line-height:1.9;border-radius:4px}
+.note:before{content:"♡";position:absolute;top:-17px;left:calc(50% - 13px);background:var(--cream);padding:0 8px;color:#c97896;font-size:24px}
+.note p{margin:0 0 12px}.sign{font:26px 'Great Vibes',cursive;color:#b45f7e;text-align:right;margin-top:16px}
+.memory-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:28px}
+.polaroid{background:white;padding:10px 10px 18px;box-shadow:0 8px 24px #a94e7018;transform:rotate(-2deg);transition:.25s}
+.polaroid:nth-child(2){transform:rotate(2deg);margin-top:18px}.polaroid:nth-child(3){transform:rotate(-1deg)}
+.photo{aspect-ratio:4/5;background:linear-gradient(145deg,#f8dce5,#fff4f6);display:grid;place-items:center;color:#b66b85;font:italic 14px 'Playfair Display',serif;overflow:hidden}
+.photo img{width:100%;height:100%;object-fit:cover}.caption{font:italic 14px 'Playfair Display',serif;margin-top:12px;color:#986174}
+.sticker-wall{max-width:650px;margin:28px auto 0;padding:28px 18px;background:linear-gradient(145deg,#fff4f7,#fffaf7);border:1px dashed #e8b9ca;border-radius:12px;display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:14px;}
+.sticker{display:inline-grid;place-items:center;min-width:78px;min-height:68px;padding:10px 13px;background:#fff;border:1px solid #f1d3de;border-radius:18px;box-shadow:0 5px 13px #a94e7012;color:#a95d7b;font:italic 14px 'Playfair Display',serif;transform:rotate(var(--tilt));}
+.sticker:nth-child(3n){background:#fce8ef}.sticker:nth-child(4n){border-radius:50%;min-width:72px;min-height:72px}.sticker .emoji{font-size:25px;line-height:1.2}.sticker small{font:10px 'DM Sans',sans-serif;letter-spacing:.5px;margin-top:4px;color:#b4778e}
+.reasons{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:25px}
+.reason{background:#fff;border:1px solid #f0d1dc;padding:17px 10px;border-radius:5px;font:italic 14px 'Playfair Display',serif;color:#89566a;min-height:90px;display:grid;place-items:center}
+.final-card{background:#fbe8ee;border:1px solid #edc4d2;padding:34px 22px;border-radius:6px}
+.envelope{border:0;background:transparent;font-size:52px;transition:.2s}.envelope:hover{transform:scale(1.08) rotate(-5deg)}
+.reveal{display:none;max-width:480px;margin:20px auto 0;line-height:1.8;background:#fffaf7;padding:22px;border:1px dashed #d99ab0}
+.reveal.show{display:block;animation:fade .5s ease}
+footer{text-align:center;color:#b77b91;font-size:12px;letter-spacing:1px;padding:0 20px 35px}
+.float{position:fixed;bottom:-30px;color:#d88ca8;pointer-events:none;animation:rise 7s linear forwards;z-index:10}
+@keyframes rise{to{transform:translateY(-110vh) rotate(35deg);opacity:0}}
+@keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:600px){main{padding-top:48px}.memory-grid{grid-template-columns:1fr 1fr}.polaroid:last-child{display:none}.reasons{grid-template-columns:repeat(2,1fr)}.note{padding:26px 20px}.hero-card{padding:48px 20px}}
+</style>
+</head>
+<body>
+<div class="hero" id="top">
+ <span class="corner c1">♡</span><span class="corner c2">✧</span><span class="corner c3">୨୧</span><span class="corner c4">♡</span>
+ <div class="hero-card">
+  <span class="bow">୨୧</span><div class="eyebrow">a little page made with love</div>
+  <h1>Happy 16th, Jazbiya</h1>
+  <p class="subtitle">for a girl who makes ordinary days feel a little brighter ♡</p>
+  <button class="primary" onclick="document.getElementById('surprise').scrollIntoView({behavior:'smooth'})">open your little surprise ✧</button>
+ </div>
+</div>
+<main>
+ <section>
+  <div class="kicker">today is all about you</div>
+  <h2>Sixteen looks lovely on you.</h2>
+  <p class="intro">A tiny corner of the internet, just for you, Jazbiya. A little reminder that you're appreciated more than you probably realise. I hope today feels as sweet and special as you are. ♡</p>
+ </section>
+ <section>
+  <div class="kicker">a note for you</div>
+  <h2>Dear Jazbiya,</h2>
+  <div class="note">
+   <p>Happiest 16th birthdayyy!! ♡ I hope this year brings you so many reasons to smile, the kind of happiness that stays, and all the little things you've been wishing for.</p>
+   <p>I'm genuinely so glad to have you in my life. Thank you for being you, for the laughs, the little moments and all the memories that somehow become my favourites. I hope you always know how loved and special you are.</p>
+   <p>Never stop being that lovely person you are. You deserve the sweetest things life has to offer. Have the prettiest birthday, pretty girl!!</p>
+   <div class="sign">with lots of love ♡</div>
+  </div>
+ </section>
+ <section>
+  <div class="kicker">a little sprinkle of cute</div>
+  <h2>Just a few things for you ♡</h2>
+  <p class="intro">A tiny sticker collection for the birthday girl. Because this page needed a little extra sweetness.</p>
+  <div class="sticker-wall">
+   <div class="sticker" style="--tilt:-7deg"><span class="emoji">🎀</span><small>pretty things</small></div>
+   <div class="sticker" style="--tilt:5deg"><span class="emoji">🧸</span><small>so loved</small></div>
+   <div class="sticker" style="--tilt:-4deg"><span class="emoji">🌷</span><small>for you</small></div>
+   <div class="sticker" style="--tilt:8deg"><span class="emoji">🪽</span><small>keep shining</small></div>
+   <div class="sticker" style="--tilt:3deg"><span class="emoji">🍓</span><small>sweet girl</small></div>
+   <div class="sticker" style="--tilt:-6deg"><span class="emoji">🫧</span><small>little joys</small></div>
+   <div class="sticker" style="--tilt:6deg"><span class="emoji">💌</span><small>love notes</small></div>
+   <div class="sticker" style="--tilt:-3deg"><span class="emoji">🦢</span><small>one of a kind</small></div>
+   <div class="sticker" style="--tilt:7deg"><span class="emoji">✨</span><small>your year</small></div>
+   <div class="sticker" style="--tilt:-5deg"><span class="emoji">🍰</span><small>sixteen!</small></div>
+   <div class="sticker" style="--tilt:4deg"><span class="emoji">💗</span><small>always</small></div>
+   <div class="sticker" style="--tilt:-8deg"><span class="emoji">🦋</span><small>beautiful you</small></div>
+  </div>
+ </section>
+ <section>
+  <div class="kicker">a few little reminders</div>
+  <h2>16 things to celebrate about you</h2>
+  <div class="reasons">
+   <div class="reason">your kind heart ♡</div><div class="reason">your laugh</div>
+   <div class="reason">your silly side</div><div class="reason">your warmth</div>
+   <div class="reason">the way you care</div><div class="reason">your little quirks</div>
+   <div class="reason">your honesty</div><div class="reason">your smile</div>
+   <div class="reason">your strength</div><div class="reason">your energy</div>
+   <div class="reason">your thoughtfulness</div><div class="reason">your dreams</div>
+   <div class="reason">your sweet soul</div><div class="reason">your uniqueness</div>
+   <div class="reason">the memories we make</div><div class="reason">simply being you ♡</div>
+  </div>
+ </section>
+ <section id="surprise">
+  <div class="final-card">
+   <div class="kicker">one last little thing</div>
+   <h2>A tiny wish, just for you</h2>
+   <p class="intro">There's a little note waiting. Tap the envelope ♡</p>
+   <button class="envelope" aria-label="Open your birthday note" onclick="document.getElementById('reveal').classList.toggle('show')">💌</button>
+   <div class="reveal" id="reveal">I hope 16 is gentle with you. I hope you find reasons to laugh until your stomach hurts, people who make you feel safe, and moments you wish you could pause. And whenever life gets a little messy, I hope you remember how much good there is in you. Happy birthday, Jazbiya. ♡</div>
+  </div>
+ </section>
+</main>
+<footer>made with love, bows & a little bit of pink · ୨୧</footer>
+<script>
+function floatHeart(){const e=document.createElement('span');e.className='float';e.textContent=['♡','✧','୨୧'][Math.floor(Math.random()*3)];e.style.left=Math.random()*100+'vw';e.style.fontSize=(13+Math.random()*15)+'px';e.style.animationDuration=(5+Math.random()*4)+'s';document.body.appendChild(e);setTimeout(()=>e.remove(),9500)}
+setInterval(floatHeart,950);
+</script>
+</body></html>
